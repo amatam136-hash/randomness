@@ -15,7 +15,7 @@ num= random. randint (1000,9999)
 number =int(input("أدخل رقم مكون من أربعة خانات: "))
 if len (str(number))!=4 :
 	print ("أدخل فقط أربعة أرقام")
-elif len (str(number)) == num:
+elif number == num:
 	print ("صحيح! نفس الرقم الذي كتبه الكمبيوتر")
 else:
 	print (f"هذا ليس الرقم الذي خمنه الكمبيوتر'_' .. الرقم الذي خمنه الكمبيوتر هو {num}")
